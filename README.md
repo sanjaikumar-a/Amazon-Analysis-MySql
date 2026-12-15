@@ -3,8 +3,8 @@
 An end-to-end relational database design and SQL data analysis project built in **MySQL Workbench** using the Amazon Fresh retail dataset (`customers`, `suppliers`, `products`, `orders`, `order_details`, and `reviews`).
 
 ## Database Schema (EER Diagram)
+<img width="786" height="733" alt="amazon_fresh_eer" src="https://github.com/user-attachments/assets/08b97b53-65a4-45e6-b3eb-7b864d7f8f0c" />
 
-![Amazon Fresh EER Diagram](amazon_fresh_eer.png)
 
 ## Project Scope & SQL Techniques
 - **Schema Design & Constraints:** Configured primary keys, foreign key relationships, `CHECK` constraints (`Rating` 1–5, `Age > 18`), `UNIQUE`, `NOT NULL`, and `DEFAULT` constraints.
